@@ -1,0 +1,54 @@
+/* QIRA ONE 095 — Ledger documentary surfaces. Presentation only; retain real records and signature checks. */
+body.jobsite main#top>.hero{--l95-ink:#172b31;--l95-muted:#4c6267;--l95-line:#ccd9d6;--l95-accent:#00636b;background:#f8faf7!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:clamp(22px,4vw,56px) 0!important;margin:12px 0 36px!important}
+body.jobsite main#top>.hero>.hero-pill{background:transparent!important;border:0!important;border-left:3px solid var(--l95-accent)!important;border-radius:0!important;padding:6px 10px!important;color:var(--l95-accent)!important;letter-spacing:.07em!important}
+body.jobsite main#top>.hero>h1{font-family:Georgia,'Times New Roman',serif!important;font-weight:600!important;font-size:clamp(42px,5.4vw,76px)!important;line-height:1.02!important;letter-spacing:-.055em!important;color:var(--l95-ink)!important;max-width:12ch!important;text-wrap:initial!important;margin:18px 0!important}
+body.jobsite main#top>.hero>p{font-size:clamp(16px,1.4vw,19px)!important;line-height:1.65!important;color:var(--l95-muted)!important;max-width:49ch!important}
+body.jobsite main#top>.hero>.hero-actions{gap:10px!important;margin-top:22px!important}
+body.jobsite main#top>.hero>.hero-actions a{min-height:48px!important;border-radius:4px!important}
+body.jobsite main#top>.hero>.hero-actions a:first-child{background:#00636b!important;color:#fff!important;border-color:#00636b!important}
+body.jobsite main#top>.hero>.hero-actions a:nth-child(2){background:transparent!important;color:#183c42!important;border-color:#9bb1ae!important}
+body.jobsite main#top>.hero>.hero-facts{border-top:1px solid var(--l95-line)!important;padding-top:12px!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px!important;width:100%}
+body.jobsite main#top>.hero>.hero-facts li{background:none!important;border:0!important;color:var(--l95-muted)!important;padding:8px 0 8px 16px!important;font-size:12px!important}
+body.jobsite main#top>.hero>.hero-facts li:before{left:0!important;top:15px!important;background:var(--l95-accent)!important}
+body.jobsite main#top>.hero>.termdemo{position:relative;background:#14272c!important;border:1px solid #35535a!important;border-radius:5px!important;box-shadow:8px 8px 0 #dce6e1!important;padding:20px!important}
+body.jobsite main#top>.hero>.termdemo:before{content:'FIELD RECORD / 01 — LOCAL COLLECTION · RECORDED CLI DEMO'!important;color:#b8d7cd!important;letter-spacing:.095em!important;line-height:1.6!important}
+body.jobsite main#top>.hero .termdemo-frame{background:#0d1c20!important;border-color:#45636a!important}
+body.jobsite main#top>.hero .termdemo-bar{background:#1f393f!important}
+body.jobsite main#top>.hero .termdemo-body{font-size:12px!important;line-height:1.65!important}
+body.jobsite main#top>.hero .termdemo-controls button,body.jobsite main#top>.hero .termdemo-transcript summary{min-height:44px!important}
+body.jobsite main#top>.hero>.trust-strip{border-block:1px solid var(--l95-line)!important;padding:0!important;gap:0!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))}
+body.jobsite main#top>.hero>.trust-strip>div{border:0!important;border-right:1px solid var(--l95-line)!important;border-radius:0!important;background:transparent!important;padding:20px!important}
+body.jobsite main#top>.hero>.trust-strip>div:last-child{border-right:0!important}
+body.jobsite main#top>.hero>.trust-strip strong{font-family:Georgia,serif!important;font-size:24px!important;color:var(--l95-ink)!important}
+body.jobsite main#top>.hero>.trust-strip span{font-size:14px!important;color:var(--l95-muted)!important}
+body.jobsite main#top>.hero>.tour{border-color:var(--l95-line)!important}
+main#top>.verify-page{--l95-line:#ccd9d6;--l95-ink:#172b31;--l95-muted:#4c6267;max-width:1000px!important;margin-inline:auto!important}
+main#top>.verify-page>h1{font-family:Georgia,serif!important;font-size:clamp(38px,5.2vw,68px)!important;letter-spacing:-.05em!important;color:var(--l95-ink)!important;line-height:1.06!important}
+main#top>.verify-page>.lede{border-left:3px solid #00636b;padding-left:18px;max-width:72ch!important;color:var(--l95-muted)!important}
+main#top>.verify-page>.steps{list-style:none!important;counter-reset:ledger95;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));padding:0!important;margin:32px 0!important;border-block:1px solid var(--l95-line);gap:0!important}
+main#top>.verify-page>.steps>li{counter-increment:ledger95;position:relative;margin:0!important;padding:54px 20px 22px!important;border:0!important;border-right:1px solid var(--l95-line)!important;min-width:0}
+main#top>.verify-page>.steps>li:last-child{border-right:0!important}
+main#top>.verify-page>.steps>li:before{content:'0' counter(ledger95)!important;position:absolute!important;left:20px!important;top:18px!important;font:650 13px/1.4 ui-monospace,monospace!important;color:#00636b!important;background:none!important;width:auto!important;height:auto!important}
+main#top>.verify-page>.steps h2{font-size:19px!important;line-height:1.2!important;letter-spacing:-.02em}
+main#top>.verify-page>.steps p{font-size:14px!important;line-height:1.6!important;color:var(--l95-muted)!important}
+main#top>.verify-page .verify-form{border-color:var(--l95-line)!important;border-radius:5px!important;background:#fff!important;padding:clamp(16px,3vw,28px)!important}
+body:has(#report-file) {background:#f8faf7!important;color:#172b31!important}
+body:has(#report-file) main.shell{max-width:1120px;width:min(100% - 40px,1120px);padding:clamp(24px,4vw,52px) 0!important}
+body:has(#report-file) main.shell>h1{font-family:Georgia,serif!important;font-size:clamp(39px,5.8vw,72px)!important;line-height:1.02!important;letter-spacing:-.055em!important;margin:12px 0 18px!important}
+body:has(#report-file) .eyebrow{color:#00636b!important}
+body:has(#report-file) .lede{color:#4c6267!important;max-width:62ch!important}
+body:has(#report-file) main .card{border:1px solid #ccd9d6!important;border-radius:5px!important;box-shadow:none!important;padding:clamp(18px,3vw,32px)!important}
+body:has(#report-file) main .card:has(#report-file){border-left:4px solid #00636b!important}
+body:has(#report-file) main .card:has(#report-file) .file{background:#eef4f1;border:1px dashed #8caaa5;border-radius:4px;padding:18px}
+body:has(#report-file) #report-file{width:100%;min-height:48px;background:#fff!important;border:1px solid #bdceca!important;border-radius:3px!important;padding:8px!important;font-size:14px!important}
+body:has(#report-file) #report-file::file-selector-button{min-height:38px;background:#00636b;color:white;border:0;border-radius:3px;padding:8px 12px;font-weight:650;margin-right:8px;cursor:pointer}
+body:has(#report-file) #review dl{border-top:1px solid #ccd9d6;padding-top:14px}
+body:has(#report-file) #review .boundary{background:#eef4f1;border-color:#00636b}
+body:has(#report-file) #review textarea{border-radius:4px}
+body:has(#report-file) #review button{border-radius:4px!important;background:#00636b!important;border-color:#00636b!important}
+body:has(#report-file) #review button.secondary{background:#fff!important;color:#00636b!important}
+body:has(#report-file) .next .grid{gap:0!important;border-block:1px solid #ccd9d6}
+body:has(#report-file) .next .grid article{padding:20px 18px;border-right:1px solid #ccd9d6}
+body:has(#report-file) .next .grid article:last-child{border-right:0}
+@media(max-width:959px){body.jobsite main#top>.hero{padding:24px 0!important}body.jobsite main#top>.hero>.termdemo{margin-top:18px!important;box-shadow:5px 5px 0 #dce6e1!important}}
+@media(max-width:640px){body.jobsite main#top>.hero>h1{font-size:clamp(39px,10.8vw,54px)!important}body.jobsite main#top>.hero>p{font-size:16px!important}body.jobsite main#top>.hero>.hero-actions{margin-top:16px!important}body.jobsite main#top>.hero>.termdemo{padding:14px!important}body.jobsite main#top>.hero>.trust-strip,main#top>.verify-page>.steps{grid-template-columns:1fr!important}body.jobsite main#top>.hero>.trust-strip>div,main#top>.verify-page>.steps>li{border-right:0!important;border-bottom:1px solid #ccd9d6!important}body.jobsite main#top>.hero>.trust-strip>div:last-child,main#top>.verify-page>.steps>li:last-child{border-bottom:0!important}main#top>.verify-page>.steps>li{padding:42px 8px 16px!important}main#top>.verify-page>.steps>li:before{left:8px!important;top:12px!important}body:has(#report-file) main.shell{width:calc(100% - 32px)}body:has(#report-file) main .card:has(#report-file) .file{padding:12px}body:has(#report-file) .next .grid article{border-right:0;border-bottom:1px solid #ccd9d6;padding:14px 0}body:has(#report-file) .next .grid article:last-child{border-bottom:0}}
